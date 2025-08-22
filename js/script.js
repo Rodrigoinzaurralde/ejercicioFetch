@@ -1,13 +1,16 @@
 // En este archivo no utilizamos el evento "DOMContentLoaded", ya que se colocó el atributo "defer" en la importación del script,
 // que nos soluciona el problema de los elementos no cargados del DOM. Más info => https://www.w3schools.com/tags/att_script_defer.asp
 
-const DATA_URL = "json/data.json" // URL que contiene los datos que queremos mostrar
+const DATA_URL = "./json/data.json" // URL que contiene los datos que queremos mostrar
 
 const container = document.getElementById("container"); // "Traemos" utilizando el DOM el div de id "container" para colocar la información en él
 
 fetch(DATA_URL)
   .then(response => response.json())
-  .then(data => showData(data.students))
+  .then(data => {
+    console.log('Datos recibidos:', data); // <-- Agrega este log
+    showData(data.students);
+  })
   .catch(error => console.error('Error al cargar los datos', error));
 /**
  * Función que recibe por parámetro un array con los datos que se mostrarán en el DOM
