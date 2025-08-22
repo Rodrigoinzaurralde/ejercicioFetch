@@ -1,0 +1,22 @@
+body{
+    min-height: 100vh;
+    background: linear-gradient(#ccc, transparent);
+}
+
+h1{
+    text-align: center;
+    font-size: 2em;
+}
+
+.container{
+    border: 1px solid #0009;
+}
+.person__item{
+    text-align: center;
+    font-size: 1.2em;
+}
+
+.person__item span{ 
+    font-weight: bold;
+    color: #ce1b1b;
+}
