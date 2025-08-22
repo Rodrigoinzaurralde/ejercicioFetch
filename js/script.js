@@ -8,7 +8,7 @@ const container = document.getElementById("container"); // "Traemos" utilizando 
 fetch(DATA_URL)
   .then(response => response.json())
   .then(data => showData(data.students))
-  .catch(error => console.error('%c Error al cargar los datos','color: red; font-weight: bold', error));
+  .catch(error => console.error('Error al cargar los datos', error));
 /**
  * Función que recibe por parámetro un array con los datos que se mostrarán en el DOM
  * Los datos se mostrarán dentro del div de id "container" y por cada ítem se está creando un nuevo párrafo donde se
